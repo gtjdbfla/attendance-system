@@ -1,0 +1,179 @@
+.screen {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.clock {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #94a3b8;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.main-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.big-btn {
+  width: 200px;
+  height: 170px;
+  font-size: 28px;
+  font-weight: 700;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.1s ease;
+}
+
+.big-btn:active {
+  transform: scale(0.96);
+}
+
+.attend-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.checkout-btn {
+  background: #b45309;
+  color: white;
+}
+
+.enroll-btn {
+  background: #334155;
+  color: #e2e8f0;
+  font-size: 22px;
+}
+
+.result-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.result-overlay.success {
+  background: #15803d;
+}
+
+.result-overlay.fail {
+  background: #b91c1c;
+}
+
+.result-overlay .name {
+  font-size: 56px;
+}
+
+.result-overlay .sub {
+  font-size: 22px;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+.spinner {
+  width: 64px;
+  height: 64px;
+  border: 8px solid rgba(255, 255, 255, 0.25);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.camera-preview {
+  width: 360px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #1e293b;
+  transform: scaleX(-1);
+  border: 2px solid #334155;
+}
+
+.camera-preview.hidden {
+  display: none;
+}
+
+.enroll-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 360px;
+}
+
+.enroll-form input {
+  font-size: 26px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid #334155;
+  background: #1e293b;
+  color: white;
+  text-align: center;
+}
+
+.enroll-form button {
+  font-size: 24px;
+  padding: 16px;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.ghost-btn {
+  background: transparent;
+  color: #94a3b8;
+  border: 2px solid #334155;
+}
+
+.status-msg {
+  margin-top: 16px;
+  font-size: 20px;
+  min-height: 28px;
+}
+
+.screen-off-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #1e293b;
+  color: #94a3b8;
+  font-size: 18px;
+  opacity: 0.6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.screen-off-btn:active {
+  opacity: 1;
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>출석 현황 대시보드</title>
+<link rel="stylesheet" href="/static/common.css" />
+<link rel="stylesheet" href="/static/dashboard.css" />
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1 id="page-title">오늘의 출석 현황</h1>
+      <div class="count" id="count">0명 출근</div>
+    </div>
+    <div class="conn" id="conn">연결 중...</div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab-btn active" id="tab-btn-attendance">출석 현황</button>
+    <button class="tab-btn" id="tab-btn-people">등록 인원</button>
+  </div>
+
+  <section id="tab-attendance" class="tab-panel">
+    <div class="attendance-layout">
+      <div class="calendar-inline" id="calendar-inline">
+        <div class="calendar-header">
+          <button type="button" id="cal-prev">‹</button>
+          <span id="cal-month-label"></span>
+          <button type="button" id="cal-next">›</button>
+        </div>
+        <div class="calendar-weekdays">
+          <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+        </div>
+        <div class="calendar-days" id="calendar-days"></div>
+        <div class="calendar-footer">
+          <span id="date-display-label"></span>
+          <button class="ghost-btn small" id="date-today-btn">오늘</button>
+        </div>
+      </div>
+      <div class="attendance-table-wrap">
+        <table>
+          <thead>
+            <tr><th>이름</th><th>출근시각</th><th>퇴근시각</th><th>근무시간</th><th>유사도</th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div class="empty hidden" id="empty">아직 출석한 인원이 없습니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-people" class="tab-panel hidden">
+    <div class="people-grid" id="people-grid"></div>
+    <div class="empty hidden" id="people-empty">등록된 인원이 없습니다.</div>
+  </section>
+</div>
+
+<script src="/static/dashboard.js"></script>
+</body>
+</html>

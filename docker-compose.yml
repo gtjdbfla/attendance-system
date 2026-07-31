@@ -1,0 +1,21 @@
+services:
+  attendance:
+    build: .
+    container_name: attendance-system
+    restart: unless-stopped
+    network_mode: host
+    privileged: true
+    volumes:
+      - ./data:/app/data
+      - /run/udev:/run/udev:ro
+      - /etc/localtime:/etc/localtime:ro
+      - /etc/timezone:/etc/timezone:ro
+      - /run/user/1000:/run/user/1000
+    environment:
+      - CAMERA_BACKEND=picamera2
+      - DB_PATH=data/attendance.db
+      - MODEL_DIR=models
+      - MATCH_THRESHOLD=0.375
+      - WAYLAND_DISPLAY=wayland-0
+      - XDG_RUNTIME_DIR=/run/user/1000
+      - SCREEN_OUTPUT=HDMI-A-1

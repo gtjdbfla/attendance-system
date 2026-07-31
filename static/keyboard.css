@@ -1,0 +1,38 @@
+.keyboard {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.kb-row {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.kb-key {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  font-size: 20px;
+  background: #1e293b;
+  color: #f1f5f9;
+  border-radius: 8px;
+  border: 1px solid #334155;
+}
+
+.kb-key:active {
+  background: #334155;
+}
+
+.kb-wide {
+  flex: 1.6;
+  font-size: 15px;
+}
+
+.kb-space {
+  flex: 4;
+}

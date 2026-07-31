@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+<title>출석 체크</title>
+<link rel="stylesheet" href="/static/common.css" />
+<link rel="stylesheet" href="/static/kiosk.css" />
+<link rel="stylesheet" href="/static/keyboard.css" />
+</head>
+<body>
+
+<section id="main-screen" class="screen">
+  <button id="screen-off-btn" class="screen-off-btn" title="화면 끄기">🌙</button>
+  <div class="clock" id="clock"></div>
+  <div class="title">출석 체크</div>
+  <div class="main-actions">
+    <button class="big-btn attend-btn" id="checkin-btn">출근</button>
+    <button class="big-btn checkout-btn" id="checkout-btn">퇴근</button>
+    <button class="big-btn enroll-btn" id="enroll-btn">신규 등록</button>
+  </div>
+  <div class="status-msg" id="main-status"></div>
+</section>
+
+<section id="enroll-screen" class="screen hidden">
+  <div class="title">신규 등록</div>
+  <div class="enroll-form">
+    <input id="enroll-name" type="text" placeholder="이름을 입력하세요" inputmode="none" autocomplete="off" />
+    <button class="primary-btn" id="enroll-submit">얼굴 촬영 후 등록</button>
+    <button class="ghost-btn" id="enroll-cancel">취소</button>
+  </div>
+  <div id="keyboard" class="keyboard hidden"></div>
+  <div class="status-msg" id="enroll-status"></div>
+</section>
+
+<section id="wait-screen" class="screen hidden">
+  <img id="camera-preview" class="camera-preview hidden" alt="" />
+  <div class="status-msg" id="wait-status">카메라 확인 중...</div>
+</section>
+
+<div id="result-overlay" class="result-overlay hidden">
+  <div class="name" id="result-name"></div>
+  <div class="sub" id="result-sub"></div>
+</div>
+
+<script src="/static/hangul.js"></script>
+<script src="/static/keyboard.js"></script>
+<script src="/static/kiosk.js"></script>
+</body>
+</html>

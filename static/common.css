@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans KR", "Noto Sans CJK KR", "NanumGothic", "UnDotum",
+    "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+}
+
+.hidden {
+  display: none !important;
+}
